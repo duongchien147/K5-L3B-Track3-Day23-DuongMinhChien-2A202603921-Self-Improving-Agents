@@ -1,0 +1,88 @@
+{
+  "alerted_weeks": [
+    3,
+    4
+  ],
+  "conditions": {
+    "candidate": "v1",
+    "config_hash": "c939f9d8592d6edaece11a443f140f00526e60c8a60b4732174dc82ffb1a907e",
+    "k_runs": 3,
+    "mode": "mock",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "n_tasks": 40,
+    "seed": 2311,
+    "split": "val"
+  },
+  "drift_series": [
+    {
+      "alert": false,
+      "rate": 0.94,
+      "week": 1
+    },
+    {
+      "alert": false,
+      "rate": 0.91,
+      "week": 2
+    },
+    {
+      "alert": true,
+      "rate": 0.84,
+      "week": 3
+    },
+    {
+      "alert": true,
+      "rate": 0.79,
+      "week": 4
+    }
+  ],
+  "drift_threshold": 0.85,
+  "pass_all_3": 0.675,
+  "pass_at_3": 0.675,
+  "runs": [
+    {
+      "cache_cleared_before_run": true,
+      "config_hash": "c939f9d8592d6edaece11a443f140f00526e60c8a60b4732174dc82ffb1a907e",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.675,
+      "passed": 27,
+      "run_id": "stretch-val-0a2c26d726404b86b7cb4ac4ebee1513",
+      "run_index": 1,
+      "seed": 2311,
+      "split": "val",
+      "total": 40,
+      "version": "v1"
+    },
+    {
+      "cache_cleared_before_run": true,
+      "config_hash": "c939f9d8592d6edaece11a443f140f00526e60c8a60b4732174dc82ffb1a907e",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.675,
+      "passed": 27,
+      "run_id": "stretch-val-d9941e2c58ba44eaa2750c964f611163",
+      "run_index": 2,
+      "seed": 2311,
+      "split": "val",
+      "total": 40,
+      "version": "v1"
+    },
+    {
+      "cache_cleared_before_run": true,
+      "config_hash": "c939f9d8592d6edaece11a443f140f00526e60c8a60b4732174dc82ffb1a907e",
+      "mode": "mock",
+      "model": "qwen/qwen3-coder-30b-a3b-instruct",
+      "pass_rate": 0.675,
+      "passed": 27,
+      "run_id": "stretch-val-97a948fb3bc2462689ab02717e331a64",
+      "run_index": 3,
+      "seed": 2311,
+      "split": "val",
+      "total": 40,
+      "version": "v1"
+    }
+  ],
+  "stretch_id": "S6",
+  "summary": "Chạy ứng viên v1 trên tập val (40 tác vụ) 3 lượt độc lập (xóa .cache/llm giữa mỗi lượt): pass@3 = 67.50%, pass^3 = 67.50%, số tác vụ dao động = 0. Do chạy ở mode mock (tất định), pass@3 = pass^3; để đo dao động ngẫu nhiên thật giữa các lượt cần chạy mode live với workspace/cache tách biệt. Chuỗi giám sát drift từ tools/drift_series.py (94 -> 91 -> 84 -> 79 %, ngưỡng 85 %) bật cảnh báo ở các tuần [3, 4].",
+  "unstable_tasks": []
+}

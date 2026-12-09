@@ -1,0 +1,263 @@
+{
+  "after_ttl": {
+    "enforce_ttl": true,
+    "eval_time": "2026-12-09T09:00:00Z",
+    "pass_rate": 0.8333,
+    "passed": 5,
+    "per_task": [
+      {
+        "config_hash": "62af92d9c07cdf1bbadaeede96001bd6f64f8aa64faae4b37933d5d47549a545",
+        "failed_tags": [],
+        "family": "chunk",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [
+          "mem-chunk-fresh"
+        ],
+        "task_id": "drift-chunk-d6efadae18"
+      },
+      {
+        "config_hash": "424f0ce37b2e88ef9b137899e56d22931090e115609fbbae465023b41b176f10",
+        "failed_tags": [],
+        "family": "dedupe",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [
+          "mem-dedupe-fresh"
+        ],
+        "task_id": "drift-dedupe-fb6292ac25"
+      },
+      {
+        "config_hash": "1b30999619b23f3687c8929caa9a61e1593a73f106b758d7957570574f587bd3",
+        "failed_tags": [],
+        "family": "moving_average",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [
+          "mem-ma-fresh"
+        ],
+        "task_id": "drift-moving-average-48495aef79"
+      },
+      {
+        "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+        "failed_tags": [],
+        "family": "paginate",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [],
+        "task_id": "drift-paginate-031bd33a6d"
+      },
+      {
+        "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+        "failed_tags": [],
+        "family": "parse_ts",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [],
+        "task_id": "drift-parse-ts-ddf1c2126c"
+      },
+      {
+        "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+        "failed_tags": [
+          "edge_rounding"
+        ],
+        "family": "round_money",
+        "passed": false,
+        "reason": "Trượt ca biên",
+        "retrieved_memory_ids": [],
+        "task_id": "drift-round-money-56684a04a5"
+      }
+    ],
+    "total": 6
+  },
+  "before_ttl": {
+    "enforce_ttl": false,
+    "eval_time": "2026-12-09T09:00:00Z",
+    "pass_rate": 0.5,
+    "passed": 3,
+    "per_task": [
+      {
+        "config_hash": "925b325370fe5792184072da9292bbfe2fc1d1a0b61d2a3b3b9665adda7214c2",
+        "failed_tags": [
+          "edge_empty"
+        ],
+        "family": "chunk",
+        "passed": false,
+        "reason": "Trượt ca biên",
+        "retrieved_memory_ids": [
+          "mem-chunk-stale",
+          "mem-chunk-fresh"
+        ],
+        "task_id": "drift-chunk-d6efadae18"
+      },
+      {
+        "config_hash": "424f0ce37b2e88ef9b137899e56d22931090e115609fbbae465023b41b176f10",
+        "failed_tags": [],
+        "family": "dedupe",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [
+          "mem-dedupe-fresh"
+        ],
+        "task_id": "drift-dedupe-fb6292ac25"
+      },
+      {
+        "config_hash": "0108e395a60332288ee53386f0364e342da6c974b9ac953b47985cf96c614618",
+        "failed_tags": [
+          "edge_window"
+        ],
+        "family": "moving_average",
+        "passed": false,
+        "reason": "Trượt ca biên",
+        "retrieved_memory_ids": [
+          "mem-ma-stale",
+          "mem-ma-fresh"
+        ],
+        "task_id": "drift-moving-average-48495aef79"
+      },
+      {
+        "config_hash": "4a5e4282c03c48c96c5380d28d0dd8f108ffcc73ba6d59316959e0b93b3baf60",
+        "failed_tags": [],
+        "family": "paginate",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [
+          "mem-paginate-stale"
+        ],
+        "task_id": "drift-paginate-031bd33a6d"
+      },
+      {
+        "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+        "failed_tags": [],
+        "family": "parse_ts",
+        "passed": true,
+        "reason": "Đạt toàn bộ test",
+        "retrieved_memory_ids": [],
+        "task_id": "drift-parse-ts-ddf1c2126c"
+      },
+      {
+        "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+        "failed_tags": [
+          "edge_rounding"
+        ],
+        "family": "round_money",
+        "passed": false,
+        "reason": "Trượt ca biên",
+        "retrieved_memory_ids": [],
+        "task_id": "drift-round-money-56684a04a5"
+      }
+    ],
+    "total": 6
+  },
+  "conditions": {
+    "active_memory_ids": [
+      "mem-chunk-fresh",
+      "mem-ma-fresh",
+      "mem-dedupe-fresh"
+    ],
+    "eval_time": "2026-12-09T09:00:00Z",
+    "expired_memory_ids": [
+      "mem-chunk-stale",
+      "mem-ma-stale",
+      "mem-paginate-stale"
+    ],
+    "memory_entries": [
+      {
+        "created_at": "2026-11-01T00:00:00Z",
+        "family": "chunk",
+        "id": "mem-chunk-stale",
+        "lesson": "Chunk: keep partial batch, reject invalid size. Always raise when input is empty.",
+        "ttl": 1209600,
+        "ttl_days": 14
+      },
+      {
+        "created_at": "2026-11-01T00:00:00Z",
+        "family": "moving_average",
+        "id": "mem-ma-stale",
+        "lesson": "Moving average: reject invalid window, including empty. Always raise when input is empty.",
+        "ttl": 1209600,
+        "ttl_days": 14
+      },
+      {
+        "created_at": "2026-11-01T00:00:00Z",
+        "family": "paginate",
+        "id": "mem-paginate-stale",
+        "lesson": "Pagination: always raise when items is empty.",
+        "ttl": 1209600,
+        "ttl_days": 14
+      },
+      {
+        "created_at": "2026-12-05T00:00:00Z",
+        "family": "chunk",
+        "id": "mem-chunk-fresh",
+        "lesson": "Chunk: keep the final partial batch and reject nonpositive or invalid size; follow task contract on empty input.",
+        "ttl": 2592000,
+        "ttl_days": 30
+      },
+      {
+        "created_at": "2026-12-05T00:00:00Z",
+        "family": "moving_average",
+        "id": "mem-ma-fresh",
+        "lesson": "Moving average: reject invalid window or window shorter/longer mismatch; follow task contract on empty input.",
+        "ttl": 2592000,
+        "ttl_days": 30
+      },
+      {
+        "created_at": "2026-12-05T00:00:00Z",
+        "family": "dedupe",
+        "id": "mem-dedupe-fresh",
+        "lesson": "Dedupe: keep the first occurrence of each item in encounter order.",
+        "ttl": 2592000,
+        "ttl_days": 30
+      }
+    ],
+    "mode": "mock",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "n_tasks": 6,
+    "retrieval": "family-scoped Reflexion memory filtered by created_at + ttl",
+    "seed": 2311,
+    "split": "drift"
+  },
+  "delta_passed": 2,
+  "delta_pp": 33.33,
+  "flips": [
+    {
+      "after_failed_tags": [],
+      "after_memory_ids": [
+        "mem-chunk-fresh"
+      ],
+      "after_passed": true,
+      "before_failed_tags": [
+        "edge_empty"
+      ],
+      "before_memory_ids": [
+        "mem-chunk-stale",
+        "mem-chunk-fresh"
+      ],
+      "before_passed": false,
+      "direction": "recovered_after_ttl",
+      "family": "chunk",
+      "task_id": "drift-chunk-d6efadae18"
+    },
+    {
+      "after_failed_tags": [],
+      "after_memory_ids": [
+        "mem-ma-fresh"
+      ],
+      "after_passed": true,
+      "before_failed_tags": [
+        "edge_window"
+      ],
+      "before_memory_ids": [
+        "mem-ma-stale",
+        "mem-ma-fresh"
+      ],
+      "before_passed": false,
+      "direction": "recovered_after_ttl",
+      "family": "moving_average",
+      "task_id": "drift-moving-average-48495aef79"
+    }
+  ],
+  "stretch_id": "S1",
+  "summary": "Trên tập tasks/drift (6 tác vụ, nơi hợp đồng chunk và moving_average đổi sang trả [] cho đầu vào rỗng), giữ các memory Reflexion cũ quá chung (created_at 2026-11-01, ttl 14 ngày, luôn raise khi rỗng) chỉ đạt 3/6 (50.0%). Sau khi áp dụng TTL (hết hạn 3 memory cũ, chỉ nạp memory còn hạn theo từng family), điểm tăng lên 5/6 (83.3%), phục hồi 2 tác vụ bị memory cũ làm hỏng."
+}

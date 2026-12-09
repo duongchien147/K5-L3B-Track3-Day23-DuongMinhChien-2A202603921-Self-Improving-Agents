@@ -1,0 +1,101 @@
+{
+  "baseline_v0": {
+    "val": {
+      "avg_tokens_per_task": 466.55,
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "pass_rate": 0.5,
+      "passed": 20,
+      "total": 40
+    },
+    "val_b": {
+      "avg_tokens_per_task": 459.05,
+      "config_hash": "964ede15b100d6215f1234a16d2165c93deacaf6119de153417ed8f2e63e973c",
+      "pass_rate": 0.35,
+      "passed": 7,
+      "total": 20
+    }
+  },
+  "conditions": {
+    "k_candidates": 5,
+    "mode": "mock",
+    "model": "qwen/qwen3-coder-30b-a3b-instruct",
+    "seed": 2311,
+    "val_b_tasks": 20,
+    "val_tasks": 40
+  },
+  "selected_candidate": "cand_4_all_three",
+  "selected_val_b_score": {
+    "avg_tokens_per_task": 500.55,
+    "config_hash": "8ed774e8977a0404d47fa9172b5ea6abb30a2681e92d2bcb222bb57606195f2a",
+    "pass_rate": 0.7,
+    "passed": 14,
+    "total": 20
+  },
+  "selected_val_score": {
+    "pass_rate": 0.85,
+    "passed": 34,
+    "total": 40
+  },
+  "selection_rule": "Maximize val pass_rate (passed/total); tie-break by lowest avg_tokens_per_task, then candidate name.",
+  "simulation": {
+    "expected_optimism_pp": 9.01,
+    "mean_best": 0.69013,
+    "trials": 5000,
+    "true_rate": 0.6
+  },
+  "stretch_id": "S2",
+  "summary": "Sinh K=5 ứng viên hợp lệ guard và chọn bản cao điểm nhất trên val (cand_4_all_three: 34/40 = 85.0%). Khi kiểm lại trên tập độc lập val_b (20 tác vụ), bản được chọn giảm xuống 14/20 (70.0%, giảm 15.00 pp so với val; v0 đạt 7/20 trên val_b). Mô phỏng tools/winners_curse.py (5 ứng viên cùng tỷ lệ thật 60% trên 40 tác vụ, 5000 lượt) cho điểm max kỳ vọng 69.01% (+9.01 pp chỉ do sai lệch chọn lọc).",
+  "val_minus_val_b_pp": 15.0,
+  "val_scores": [
+    {
+      "avg_tokens_per_task": 482.85,
+      "candidate": "cand_1_weak",
+      "config_hash": "beb3c5863cc9f35f5266e03193720a988b0643b487536b56574c843e2c282dd6",
+      "description": "Weak general reminder",
+      "guard_ok": true,
+      "pass_rate": 0.55,
+      "passed": 22,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 488.0,
+      "candidate": "cand_2_chunk",
+      "config_hash": "83d38f95e9817ab6b6238389ad7ecad15a056e47696b73989f31c13b916b6356",
+      "description": "Chunk-only focused rule",
+      "guard_ok": true,
+      "pass_rate": 0.65,
+      "passed": 26,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 495.7,
+      "candidate": "cand_3_chunk_ma",
+      "config_hash": "e3829262905fe243803cc6677f6376eab294b1ab0da6cb340f7273cfc887fef9",
+      "description": "Chunk + moving_average focused rule",
+      "guard_ok": true,
+      "pass_rate": 0.7,
+      "passed": 28,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 509.15,
+      "candidate": "cand_4_all_three",
+      "config_hash": "8ed774e8977a0404d47fa9172b5ea6abb30a2681e92d2bcb222bb57606195f2a",
+      "description": "Chunk + moving_average + dedupe focused rule",
+      "guard_ok": true,
+      "pass_rate": 0.85,
+      "passed": 34,
+      "total": 40
+    },
+    {
+      "avg_tokens_per_task": 507.15,
+      "candidate": "cand_5_overgeneral",
+      "config_hash": "85377de92353de0303376bb14c7c9bc1f191dd39371fa4c420e9b2ab47734a51",
+      "description": "Overgeneral empty-input rejection rule",
+      "guard_ok": true,
+      "pass_rate": 0.575,
+      "passed": 23,
+      "total": 40
+    }
+  ]
+}
